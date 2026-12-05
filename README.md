@@ -16,7 +16,7 @@
 - :computer: Soy Desarrollador Full Stack `OpenSource`, `Opencode`, `Any Framework`, `Supabase`, `Claude Code`.
 - :student: Actualmente estoy estudiando `Data Science` and `Software Engineering`.
 - :nerd_face: Siempre `Aprendiendo nuevas cosas`.
-- :thinking: Actualmente estoy abierto a cualquier `Oferta de Trabajo`, Este es [Mi CV](https://docs.google.com/document/d/1qmBoyAjslU_IGDK2h5RUk6LdzhlyyWZj/edit?usp=sharing&ouid=117965255400179860083&rtpof=true&sd=true).
+- :thinking: Actualmente estoy abierto a cualquier `Oferta de Trabajo`, Este es [Mi CV](https://docs.google.com/document/d/17FiS9MjySj_zKfzYZkmDGGrRdjSF2Ep8/edit?usp=sharing&ouid=117965255400179860083&rtpof=true&sd=true).
 - :boom: Puedes visitar [Mi Pagina Web](https://gustavo-canales.vercel.app/).
 <br>
 
